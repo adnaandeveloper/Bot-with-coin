@@ -28,7 +28,7 @@ def get_bnb_tokens():
                 }
         return list(tokens.values())
     except Exception as e:
-        print(f"Fejl ved hentning: {e}")
+        print(f"Fejl ved hentnng: {e}")
         return []
 
 async def send_token_list():
